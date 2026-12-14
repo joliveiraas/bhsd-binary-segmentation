@@ -1,6 +1,6 @@
 # Segmentação de Hemorragia Intracraniana em TC: U-Net versus limiar de Hounsfield
 
-Projeto final da disciplina **Tópico Especial em Computação Gráfica (2026.2)**, PPG em Engenharia Elétrica, Universidade Federal do Recôncavo da Bahia (UFRB).
+Projeto final da disciplina **Tópico Especial em Computação Gráfica (2026.2)** da Universidade Federal do Recôncavo da Bahia (UFRB).
 
 **Autoras:** Joana O. Silva e Nataly B. Pereira
 **Professor:** José Valentim dos Santos Filho
@@ -33,7 +33,7 @@ Utilizamos o **BHSD** (*Brain Hemorrhage Segmentation Dataset*), com 192 exames 
 - Repositório oficial: https://github.com/White65534/BHSD
 - Versão usada (Kaggle): `hoangxuanviet/multiclass-brain-hemorrhage-segmentation`, pasta `label_192`
 
-**Licença dos dados:** o BHSD é distribuído sob licença não comercial e sem derivações (NC-ND). Os dados **não** estão incluídos neste repositório; cada usuário deve baixá-los diretamente da fonte.
+**Licença dos dados:** o BHSD é distribuído sob licença não comercial e sem derivações (NC-ND). Os dados **não** estão incluídos neste repositório.
 
 ## Estrutura do repositório
 
@@ -51,7 +51,7 @@ Utilizamos o **BHSD** (*Brain Hemorrhage Segmentation Dataset*), com 192 exames 
 1. Abra `notebook.ipynb` no Google Colab e ative a GPU em *Ambiente de execução → Alterar tipo de ambiente de execução*.
 2. Configure suas credenciais do Kaggle (`kaggle.json`) para baixar o conjunto.
 3. Execute as seções na ordem:
-   1. **Dados:** download, auditoria (R1), divisão (R2), janelamento e balanceamento
+   1. **Dados:** download, auditoria, divisão, janelamento e balanceamento
    2. **Funções utilitárias:** métricas e gráficos
    3. **Treino e validação:** U-Net com três sementes
    4. **Linha de base:** limiar de HU ajustado na validação
