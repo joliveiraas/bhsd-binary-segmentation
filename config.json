@@ -1,0 +1,68 @@
+{
+  "USE_AMP": true,
+  "DRIVE_DIR": "/content/drive/MyDrive/TCC/bhsd_binario",
+  "SLICES_DIR": "/content/bhsd_slices_512",
+  "RAW_NUM_CLASSES": 6,
+  "RAW_CLASS_NAMES": [
+    "fundo",
+    "EDH",
+    "IPH",
+    "IVH",
+    "SAH",
+    "SDH"
+  ],
+  "RAW_LESION_CLASSES": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "NUM_CLASSES": 2,
+  "CLASS_NAMES": [
+    "Sem les\u00e3o",
+    "Hemorragia"
+  ],
+  "LESION_CLASSES": [
+    1
+  ],
+  "WINDOWS": [
+    [
+      40,
+      80
+    ],
+    [
+      80,
+      200
+    ],
+    [
+      600,
+      2800
+    ]
+  ],
+  "INPUT_MODE": "1win",
+  "IN_CHANNELS": 1,
+  "IMG_SIZE": 512,
+  "BATCH_SIZE": 4,
+  "PIN_MEMORY": true,
+  "NUM_WORKERS": 2,
+  "LR": 0.0001,
+  "EPOCHS": 50,
+  "PATIENCE": 10,
+  "SUBSET_SIZE": 1500,
+  "LOSS_NAME": "ce_dice",
+  "SEED": 42,
+  "SEEDS": [
+    42,
+    43,
+    44
+  ],
+  "ENCODERS": [
+    [
+      "densenet121"
+    ]
+  ],
+  "N_PLOTS": 4,
+  "ONLY_LESION": true,
+  "PLOT_SEED": 0
+}
