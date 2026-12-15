@@ -3,6 +3,7 @@
 Projeto final da disciplina **Tópico Especial em Computação Gráfica (2026.2)** da Universidade Federal do Recôncavo da Bahia (UFRB).
 
 **Autoras:** Joana O. Silva e Nataly B. Pereira
+
 **Professor:** José Valentim dos Santos Filho
 
 ## Pergunta
